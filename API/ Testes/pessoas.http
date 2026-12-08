@@ -1,0 +1,6 @@
+@base = http://localhost:5000
+
+### Listar
+GET {{base}}/api/imc/listar
+
+###
